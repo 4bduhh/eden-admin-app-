@@ -1,5 +1,5 @@
 /* Eden Admin service worker — change VERSION when you update files */
-const VERSION = 'eden-admin-v2';
+const VERSION = 'eden-admin-v3';
 const SHELL = ['./', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png',
   './icons/icon-maskable-192.png', './icons/icon-maskable-512.png',
